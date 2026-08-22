@@ -8,7 +8,9 @@
 
 ## 下载
 
-前往 [Releases](../../releases/latest) 页面下载最新版本的 `PDF-Toolkit.zip`。
+- GitHub：前往 [Releases](../../releases/latest) 页面下载最新版本的 `PDF-Toolkit.zip`。
+- 百度网盘（GitHub 打不开时用这个）：
+  链接: https://pan.baidu.com/s/1Ip6J6tXr_-oK4K9qhP08BA?pwd=1234 提取码: 1234
 
 ## 使用方法
 
